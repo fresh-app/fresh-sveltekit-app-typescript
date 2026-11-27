@@ -1,7 +1,17 @@
 {
 	"extends": "$app/tsconfig",
 	"compilerOptions": {
-		"strict": true
+		"strict": true,
+		"types": [
+			"$app/types",
+			"node"
+		]
 	},
-	"include": ["src", "vite.config.ts"]
+	"include": [
+		"src",
+		"vite.config.ts",
+		"eslint.config.js",
+		"playwright.config.ts",
+		"prettier.config.js"
+	]
 }
